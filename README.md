@@ -8,6 +8,7 @@
 
 | 你正在做什么 | 从这里进入 | 建议先想清楚的问题 |
 | --- | --- | --- |
+| 把制度拆成审前检查表 | [制度转审计检查清单](https://github.com/wanghuifangshouzhuo/policy-to-checklist) · [下载 ZIP](https://github.com/wanghuifangshouzhuo/policy-to-checklist/releases/latest/download/policy-to-checklist.zip) | 哪些条件会触发检查？遇到例外还要查什么？ |
 | 查国企采购 | [国企采购审计](https://github.com/wanghuifangshouzhuo/soe-procurement-audit-skills-guoqi-caigou) | 这笔采购发生时，适用哪一版制度和哪一档审批权限？ |
 | 查贸易业务 | [贸易审计](https://github.com/wanghuifangshouzhuo/trade-audit-skill) | 抽一笔交易，合同、交付记录和回款能否对应？ |
 | 查工程项目 | [工程审计](https://github.com/wanghuifangshouzhuo/gongcheng-audit) | 结算里多出来的工程量，能追到哪张签证单？ |
@@ -15,6 +16,14 @@
 | 复核审计发现 | [审计问题是否写入报告](https://github.com/wanghuifangshouzhuo/audit-report-check) | 现有证据能支持哪一句判断？还缺哪一份材料？ |
 
 表里最后一列是我建议的切入点。各项目的具体功能、使用环境和操作方法，请看对应仓库的说明。Skill 是给 AI 助手使用的一组工作指引，使用前先确认你的工具支持相应格式。
+
+## 制度转审计检查清单
+
+[使用说明和四表样例](https://github.com/wanghuifangshouzhuo/policy-to-checklist) · [下载 Skill 安装包 ZIP](https://github.com/wanghuifangshouzhuo/policy-to-checklist/releases/latest/download/policy-to-checklist.zip)
+
+审前只有制度、还没拿到台账时，可以先把条款拆成检查问题、调取资料和核查步骤，再用虚构情形验证、纠错和复测。比如“达到 5 万元”是否包含恰好 5 万元？免询价后还要不要经理批准？
+
+这个 Skill 用于编制和复核清单。下方的「制度规则审单工作台」是另一个项目，用于逐笔筛查付款。试用请用模拟或获准使用的脱敏材料，结果需人工复核。
 
 ## 正在准备免费分享
 
